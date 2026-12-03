@@ -3,6 +3,9 @@ title: "Final Project Proposal"
 author: "Emily Zhang"
 date: "2026-11-18"
 format: html
+bibliography: 
+  - nhanes.bib
+  - waterborne.bib
 ---
 
 **To:** BST260 Teaching Team, Fall 2026
@@ -15,6 +18,8 @@ format: html
 
 **Research question.** How does the type of etiologic agent relate to the number of illnesses and deaths in a US waterborne disease outbreak?
 
+**Related/previous work.** "Causes of outbreaks associated with drinking water in the United States from 1971 to 2006" [@Craun2010].
+
 **Unit of analysis and population.** The unit is a single reported outbreak. The population is waterborne disease outbreaks reported to CDC in the US, from 1971-2023.
 
 **Exposure.** I will group the many distinct etiology values into a few broader categories, keeping missing or unknown etiology as its own category. I will explore different grouping criteria and etiology statuses.
@@ -26,6 +31,8 @@ format: html
 ## Vignette 2: NHANES
 
 **Research question.** Is physical activity associated with systolic blood pressure among US young adults?
+
+**Related/previous work.** "Effect of moderate to high intensity aerobic exercise on blood pressure in young adults: The TEPHRA open, two-arm, parallel superiority randomized clinical trial." [@Williamson2022]
 
 **Unit of analysis and population.** The unit is a survey participant. The population is civilian, non-institutionalized US adults aged 19-40.
 
