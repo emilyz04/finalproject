@@ -4,8 +4,8 @@ author: "Emily Zhang"
 date: "2026-11-18"
 format: html
 bibliography: 
-  - nhanes.bib
-  - waterborne.bib
+  - williamson.bib
+  - craun.bib
 ---
 
 **To:** BST260 Teaching Team, Fall 2026

@@ -7,15 +7,28 @@ Authors@R:
            role = c("aut", "cre"),
            email = "zhangemily@gmail.com",
            comment = c(ORCID = "0000-0002-1825-0097"))
-Description: provide text on what your project emphasizes and 
-	accomplishes in three or more complete sentences.
-Depends: R (>= 4.5.0)
-Imports: dplyr, ggplot2, stats
-Suggests: knitr, testthat, rmarkdown, pkgdown
+Description: This package documents two analyses of public health data for BST260. The first examines how the type of etiologic agent relates to the size and severity of US waterborne disease outbreaks from 1971 to 2023, using CDC outbreak reporting data. The second examines whether physical activity is associated with systolic blood pressure among US adults aged 19 to 40, using NHANES 2009 to 2012 data. Each vignette documents data provenance, descriptive statistics, analyses, findings, and limitations.
+Depends: 
+    R (>= 4.5.0),
+    tidyverse
+Imports: 
+    brglm2,
+    dplyr,
+    ggplot2,
+    knitr,
+    MASS,
+    NHANES,
+    scales,
+    stats
+Suggests: 
+    testthat,
+    rmarkdown,
+    pkgdown,
+    quarto
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8
 URL: https://github.com/emilyz04/finalproject
-BugReports: https://github.com/emilyz04/finalproject
+BugReports: https://github.com/emilyz04/finalproject/issues
 Config/roxygen2/version: 8.1.1
 Roxygen: list(markdown=TRUE)
